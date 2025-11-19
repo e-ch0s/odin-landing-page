@@ -1,0 +1,196 @@
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto;
+}
+.header,
+.footer,
+.main {
+    background-color: #1F2937;
+}
+
+.header,
+.main,
+.info,
+.quote-box,
+.action,
+.footer {
+    padding: 0 300px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    height: 72px;
+    align-items: center;    
+}
+
+button,
+.logo,
+.main-text,
+.action-text,
+.action-header,
+.footer,
+.image {
+    color: #F9FAF8
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.main{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-text {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+a,
+.secondary-text {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.main-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.main-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image {
+    flex: 1;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+    gap: 10px;
+}
+
+.block {
+    border-style: solid;
+    border-color: #3882F6;
+    border-width: 5px;
+    border-radius: 30px;
+}
+
+button {
+    background-color: #3882F6;
+    border-radius: 8px;
+    padding: 5px 30px;
+    font-family: Roboto;
+    align-self: flex-start;
+    border-style: none;
+}
+
+.quote,
+.info-header {
+     font-size: 36px;
+     color: #1F2937;
+}
+
+.info-header {
+    font-weight: 900;
+    padding: 20px;
+}
+
+.quote {
+    font-weight: 300;
+}
+
+.item-box {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    gap: 10px;
+    text-align: center;
+}
+
+.block {
+    height: 150px;
+}
+
+.quote-box {
+    background-color: #E5E7EB;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.author {
+    align-self: flex-end;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.action {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3882F6;
+    border-radius: 10px;
+    height: 100px;
+    flex-grow: 1;
+    gap: 100px;
+}
+
+.action-header {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.action button {
+    border-color: #E5E7EB;
+    border-style: solid;
+    align-self: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+}
